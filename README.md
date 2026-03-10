@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/52fdc399-34d6-4d52-b3c9-78e38c34fd26/thumbnail" >
+</p>
 
 <!--
 **LameArk/LameArk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
